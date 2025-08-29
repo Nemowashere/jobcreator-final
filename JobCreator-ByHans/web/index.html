@@ -1,0 +1,75 @@
+<!-- html/index.html -->
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <title>Job Creator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app" class="container hidden">
+    <div class="header">
+      <h1>Job Creator</h1>
+      <div class="actions">
+        <button id="refreshRes" class="btn secondary">Načíst data pro job</button>
+        <button id="closeBtn" class="btn secondary">Zavřít</button>
+      </div>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h2>Základ</h2>
+        <label>Název (internal)</label>
+        <input id="jobName" placeholder="např. winery" />
+        <label>Label (viditelný)</label>
+        <input id="jobLabel" placeholder="např. Vinárna" />
+        <small>Pozn.: NPC cílí na již uložené body/akce pro tento job.</small>
+      </div>
+
+      <div class="card">
+        <h2>Grades</h2>
+        <div id="grades"></div>
+        <button id="addGrade" class="btn">+ Přidat grade</button>
+      </div>
+
+      <div class="card">
+        <h2>Garáže</h2>
+        <div id="garages"></div>
+        <button data-block="garages" class="btn pick">+ Přidat z pozice</button>
+      </div>
+
+      <div class="card">
+        <h2>Sklady</h2>
+        <div id="storages"></div>
+        <button data-block="storages" class="btn pick">+ Přidat z pozice</button>
+      </div>
+
+      <div class="card">
+        <h2>Osobní sklady</h2>
+        <div id="pstorages"></div>
+        <button data-block="pstorages" class="btn pick">+ Přidat z pozice</button>
+      </div>
+
+      <div class="card">
+        <h2>Akce</h2>
+        <div id="actions"></div>
+        <button id="addAction" class="btn">+ Nová akce</button>
+        <small>Tip: harvest → item grape; process → grape → grape_juice; sell → grape_juice.</small>
+      </div>
+
+      <div class="card">
+        <h2>NPC</h2>
+        <div id="npcs"></div>
+        <button id="addNpc" class="btn">+ Přidat NPC</button>
+        <small>Nevidíš cíle? Ulož job a stiskni „Načíst data pro job“.</small>
+      </div>
+    </div>
+
+    <div class="footer">
+      <button id="saveBtn" class="btn primary">Uložit job</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

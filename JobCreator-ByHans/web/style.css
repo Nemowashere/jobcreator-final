@@ -1,0 +1,12 @@
+/* html/style.css */
+* { box-sizing: border-box; font-family: Inter, Arial, sans-serif; }
+body { margin: 0; background: #0b0d12; color: #e7e7ea; }
+.hidden { display: none; }
+.container { width: 92%; max-width: 1200px; margin: 30px auto; }
+.header { display: flex; align-items: center; justify-content: space-between; }
+.header .actions { display: flex; gap: 8px; }
+h1 { margin: 0; font-size: 24px; font-weight: 700; }
+.grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 16px; }
+.card { background: #121624; border: 1px solid #1f2a44; border-radius: 10px; padding: 14px; }
+h2 { margin-top: 0; font-size: 18px; }
+label { display: block;
